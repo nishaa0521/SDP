@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Activities</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Activities & Assignments</h1>
+        <p>Complete your activities and submit your assignments on time.</p>
+    </header>
+
+    <br>
+
+    <section>
+        <h2>My Activities</h2>
+
+        <table>
+            <tr>
+                <th>Activity</th>
+                <th>Course</th>
+                <th>Due Date</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Python Programming Quiz</td>
+                <td>Python</td>
+                <td>20 November 2026</td>
+                <td>Pending</td>
+            </tr>
+
+            <tr>
+                <td>Personal Portfolio Website</td>
+                <td>Web Development</td>
+                <td>23 November 2026</td>
+                <td>Pending</td>
+            </tr>
+
+            <tr>
+                <td>AI Research Report</td>
+                <td>Artificial Intelligence</td>
+                <td>28 November 2026</td>
+                <td>Upcoming</td>
+            </tr>
+        </table>
+    </section>
+
+    <br>
+
+    <section>
+        <h2>Assignment Details</h2>
+
+        <h3>Activity 1: Python Programming</h3>
+        <p><b>Task:</b> Write a Python program to perform basic arithmetic operations.</p>
+        <p><b>Instructions:</b> Create a program using functions and user input. Upload your completed Python file.</p>
+        <p><b>Accepted File:</b> .py</p>
+        <p><b>Maximum Marks:</b> 20</p>
+
+        <hr>
+
+        <h3>Activity 2: Web Development</h3>
+        <p><b>Task:</b> Design a personal portfolio website using HTML and CSS.</p>
+        <p><b>Instructions:</b> Create a homepage with your introduction, skills and projects.</p>
+        <p><b>Accepted File:</b> .html, .css or .zip</p>
+        <p><b>Maximum Marks:</b> 30</p>
+
+        <hr>
+
+        <h3>Activity 3: Artificial Intelligence</h3>
+        <p><b>Task:</b> Prepare a report about real-world applications of Artificial Intelligence.</p>
+        <p><b>Instructions:</b> Explain at least five applications with examples.</p>
+        <p><b>Accepted File:</b> .pdf or .docx</p>
+        <p><b>Maximum Marks:</b> 25</p>
+
+    </section>
+
+    <br>
+
+    <section>
+        <h2>Submit Your Assignment</h2>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <label>Select Activity:</label>
+            <select name="activity" required>
+                <option value="">-- Select Activity --</option>
+                <option value="python">Python Programming Quiz</option>
+                <option value="web">Personal Portfolio Website</option>
+                <option value="ai">AI Research Report</option>
+            </select>
+
+            <br><br>
+
+            <label>Student Name:</label>
+            <input type="text" name="studentname" required>
+
+            <br><br>
+
+            <label>Upload Assignment:</label>
+            <input type="file" name="assignment" required>
+
+            <br><br>
+
+            <label>Additional Comments:</label>
+            <br>
+            <textarea name="comments" rows="4" cols="40"></textarea>
+
+            <br><br>
+
+            <center>
+                <button type="submit" class="register1">
+                    Submit Assignment
+                </button>
+
+                <button type="reset" class="register1">
+                    Clear Form
+                </button>
+            </center>
+
+        </form>
+
+    </section>
+
+    <br>
+
+    <section>
+        <h2>Submission Guidelines</h2>
+
+        <ul>
+            <li>Upload the correct file for the selected activity.</li>
+            <li>Check the file format before submission.</li>
+            <li>Ensure your name is included in your assignment.</li>
+            <li>Submit assignments before the deadline.</li>
+            <li>Do not upload corrupted or empty files.</li>
+        </ul>
+
+    </section>
+
+    <br>
+
+    <center>
+        <a href="student-dashboard.html" class="register1">
+            Back to Dashboard
+        </a>
+    </center>
+    <br>
+
+</body>
+</html>
